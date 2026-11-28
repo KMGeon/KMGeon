@@ -17,8 +17,6 @@
 | [#5052](https://github.com/spring-projects/spring-batch/pull/5052) | [#5051](https://github.com/spring-projects/spring-batch/issues/5051) | `JobOperatorTestUtils` 생성자 오류 메시지 수정 | [`b848638`](https://github.com/spring-projects/spring-batch/commit/b848638) 2025.10 |
 | [#5327](https://github.com/spring-projects/spring-batch/pull/5327) | - | Groovy 5.1.2 의존성 업데이트 | [`264e102`](https://github.com/spring-projects/spring-batch/commit/264e102) 2026.09 |
 
-> Spring Batch는 메인테이너가 rebase 후 직접 머지해서 PR 상태가 Closed로 보임. 실제 반영은 머지 커밋 링크로 확인 가능.
-
 ### [Orca](https://github.com/stablyai/orca/issues?q=author%3AKMGeon)
 
 | PR | 이슈 | 내용 | 머지 |
